@@ -68,18 +68,23 @@ latest_posts:
     inset: 0 auto 0 50%;
     width: 100vw;
     transform: translateX(-50%);
-    background: var(--portfolio-hero);
+    /* Photo: Declan Sun, Unsplash License */
+    background-color: #18364b;
+    background-image: linear-gradient(90deg, rgba(13,31,48,.78), rgba(13,31,48,.48)), url("https://images.unsplash.com/photo-1776320207001-e31195433019?q=80&w=2113&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-size: cover;
+    background-position: center, center 50%;
     border-bottom: 1px solid var(--portfolio-border);
   }
   .post-header .post-title {
     font-size: clamp(2rem, 3.5vw, 3rem);
     font-weight: 500;
     letter-spacing: -.035em;
-    color: var(--portfolio-heading);
+    color: #fff !important;
+    text-shadow: 0 2px 12px rgba(0,0,0,.4);
     margin-bottom: .7rem;
   }
   .post-header .post-title span { color: inherit; }
-  .post-header .desc { color: var(--portfolio-subtitle); margin-bottom: 0; line-height: 1.65; }
+  .post-header .desc { color: #f0f5fa !important; text-shadow: 0 2px 12px rgba(0,0,0,.4); margin-bottom: 0; line-height: 1.65; }
   .post article { line-height: 1.75; color: var(--portfolio-text); }
   .post article h2 { color: var(--portfolio-heading); font-size: 1.5rem; font-weight: 600; letter-spacing: -.015em; }
   .profile img { border: 1px solid var(--portfolio-border); border-radius: 8px; box-shadow: 0 8px 22px rgba(27, 60, 86, .09); }
