@@ -92,7 +92,7 @@
           <!-- About -->
           <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
             <a class="nav-link" href="{{ '/' | relative_url }}">
-              {{- about_title }}
+              {{- about_title | capitalize }}
               {% if page.permalink == '/' %}
                 <span class="sr-only">(current)</span>
               {% endif %}
@@ -105,7 +105,7 @@
             {% if p.nav and p.autogen == null %}
               {% if p.permalink == '/publications/' %}
                 <li class="nav-item dropdown {% if page.permalink == '/publications/' or page.permalink == '/conferences/' %}active{% endif %}" id="publications-nav" style="display:flex;align-items:center;flex-wrap:wrap;position:relative;">
-                  <a class="nav-link" href="{{ '/publications/' | relative_url }}" {% if page.permalink == '/publications/' %}aria-current="page"{% endif %}>publications</a>
+                  <a class="nav-link" href="{{ '/publications/' | relative_url }}" {% if page.permalink == '/publications/' %}aria-current="page"{% endif %}>Publications</a>
                   <button class="nav-link dropdown-toggle" type="button" id="publicationsDropdown" data-nav-dropdown-toggle="true" aria-label="Open Publications submenu" aria-haspopup="true" aria-expanded="false" style="padding-left:0;padding-right:.35rem;margin-left:-.25rem;background:none;border:0;cursor:pointer;"></button>
                   <div class="dropdown-menu dropdown-menu-right" aria-labelledby="publicationsDropdown">
                     <a class="dropdown-item {% if page.permalink == '/publications/' %}active{% endif %}" href="{{ '/publications/' | relative_url }}">Journal Articles</a>
