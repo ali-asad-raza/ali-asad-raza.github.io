@@ -9,7 +9,8 @@ nav_order: 1
 <style>
 html { overflow-x: clip; }
 .post-header { position: relative; isolation: isolate; top: -3rem; min-height: 255px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2.5rem 0; margin-bottom: -1rem; color: #fff; }
-.post-header::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background-color: #22394b; background-image: linear-gradient(90deg,rgba(12,32,47,.71),rgba(12,32,47,.46),rgba(12,32,47,.71)),url("https://upload.wikimedia.org/wikipedia/commons/6/66/NDI%3B_Exposing_the_cracks_%285123802%29.jpg"); background-size: cover; background-position: center, center 60%; }
+/* Banner: Metal structure from below by Levi Saunders, CC0 1.0; https://commons.wikimedia.org/wiki/File:Metal_structure_from_below_(Unsplash).jpg */
+.post-header::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background-color: #22394b; background-image: linear-gradient(90deg,rgba(12,32,47,.71),rgba(12,32,47,.46),rgba(12,32,47,.71)),url("https://upload.wikimedia.org/wikipedia/commons/5/5d/Metal_structure_from_below_%28Unsplash%29.jpg"); background-size: cover; background-position: center, center 50%; }
 .post-header .post-title { color: #fff !important; font-size: clamp(2rem,4vw,3rem); font-weight: 600; letter-spacing: .01em; margin: 0; text-shadow: 0 2px 12px rgba(0,0,0,.38); }
 .post-header .desc { display: none; }
 .research-intro { font-size: 1.05rem; line-height: 1.8; margin: 0 0 2rem; }
@@ -22,7 +23,6 @@ html { overflow-x: clip; }
 .research-area ul { margin-bottom: 0; line-height: 1.75; }
 .research-process { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .65rem; margin: 1rem 0 1.8rem; }
 .research-step { border: 1px solid var(--global-divider-color); border-top: 3px solid #367a97; border-radius: 5px; padding: .8rem .65rem; text-align: center; font-size: .95rem; font-weight: 500; background-color: var(--global-bg-color); }
-.research-credit { margin-top: 1.2rem; font-size: .75rem; color: var(--global-text-color-light); }
 @media(max-width: 575px) { .post-header { min-height:190px; padding:1.75rem 0; } .research-process { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 
 .research-gallery { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:1.25rem; margin:1.5rem 0 1rem; }
@@ -102,4 +102,3 @@ html { overflow-x: clip; }
   </ul>
 </section>
 
-<p class="research-credit">Banner photograph: illustrative ultrasonic inspection, <a href="https://commons.wikimedia.org/wiki/File:NDI;_Exposing_the_cracks_(5123802).jpg">U.S. Air Force / Alexandria Lee</a> (public domain).</p>
