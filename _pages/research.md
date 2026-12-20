@@ -54,11 +54,6 @@ html { overflow-x: clip; }
 
 <section class="research-area">
   <h2>Phase-Based Signal Processing and Defect Imaging</h2>
-  <p>Development of signal processing and imaging approaches that exploit phase information in ultrasonic guided-wave measurements to locate defects.</p>
-  <ul>
-    <li>Cross-spectral features and phase-sensitive damage indicators</li>
-    <li>Probabilistic imaging and defect localization using RAPID mapping</li>
-  </ul>
 <div class="research-gallery" aria-label="Selected figures from my published research">
   <figure>
     <a class="figure-link" href="https://www.researchgate.net/publication/412354328/figure/fig1/AS:11431282359661806@1787033693582/Schematic-of-the-numerical-model-geometry-showing-a-square-aluminum-plate-with-a_W640.jpg" target="_blank" rel="noopener"><img src="https://www.researchgate.net/publication/412354328/figure/fig1/AS:11431282359661806@1787033693582/Schematic-of-the-numerical-model-geometry-showing-a-square-aluminum-plate-with-a_W640.jpg" alt="Numerical model and circular sensor layout" referrerpolicy="no-referrer" decoding="async"></a>
