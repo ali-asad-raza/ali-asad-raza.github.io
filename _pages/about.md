@@ -101,6 +101,8 @@ latest_posts:
     .post-header { min-height: 210px; padding: 2rem 0; }
     .research-interests { grid-template-columns: 1fr; }
   }
+  .experience-present { color: #147a45; font-weight: 600; }
+  html[data-theme="dark"] .experience-present { color: #86d9a3; }
 </style>
 
 ## About Me
@@ -142,7 +144,7 @@ My academic and research interests focus on developing advanced methodologies fo
   <h2>Research Experience</h2>
   <div class="academic-detail">
     <strong>Graduate Research Assistant</strong>
-    <p>NDE &amp; SHM Laboratory, Changwon National University · Sep 2024 – Present</p>
+    <p>NDE &amp; SHM Laboratory, Changwon National University · Sep 2024 – <span class="experience-present">Present</span></p>
     <p>Ultrasonic guided-wave imaging, experimental investigations, finite element simulations, and physics-informed inverse methods for structural defect localization.</p>
   </div>
 </section>
