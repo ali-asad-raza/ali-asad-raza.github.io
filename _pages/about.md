@@ -100,11 +100,11 @@ latest_posts:
 
 ## About Me
 
-Welcome to my profile! I am a graduate researcher in Smart Manufacturing Engineering at Changwon National University, South Korea, affiliated with the Non-Destructive Evaluation and Structural Health Monitoring (NDE & SHM) Laboratory. I received my Bachelor's degree in Mechanical Engineering from Superior University, Lahore, Pakistan, and am currently completing my Master's degree in Smart Manufacturing Engineering.
+Welcome to my profile! I am a graduate researcher in Smart Manufacturing Engineering at Changwon National University, South Korea, affiliated with the Non-Destructive Evaluation and Structural Health Monitoring (NDE & SHM) Laboratory. I received my Bachelor's degree in Mechanical Engineering from Superior College Lahore, Pakistan, and am currently completing my M.Sc. in Mechatronics (Smart Manufacturing).
 
 My academic and research interests focus on developing advanced methodologies for defect detection, localization, and characterization in engineering structures. My research integrates wave propagation mechanics, ultrasonic sensing, signal processing, numerical simulations, and physics-informed machine learning to develop accurate and reliable techniques for non-destructive evaluation and structural health monitoring.
 
-[GitHub](https://github.com/ali-asad-raza) · [NDE & SHM Laboratory](https://sites.google.com/view/ndeshmlab)
+[ORCID](https://orcid.org/0009-0009-1756-8587) · [ResearchGate](https://www.researchgate.net/profile/Raza-Ali-Asad) · [LinkedIn](https://www.linkedin.com/in/ali-asad-raza-7a2b2229b/) · [GitHub](https://github.com/ali-asad-raza) · [CV](/cv/)
 
 <section class="academic-home-section">
   <h2>Research Interests</h2>
@@ -123,37 +123,44 @@ My academic and research interests focus on developing advanced methodologies fo
 <section class="academic-home-section">
   <h2>Education</h2>
   <div class="academic-detail">
-    <strong>Master's in Smart Manufacturing Engineering</strong>
+    <strong>M.Sc. in Mechatronics (Smart Manufacturing)</strong>
     <p>Changwon National University, South Korea · Expected February 2027</p>
     <p>Research focus: Phase-based features and neural-network scattering inversion for guided-wave defect imaging.</p>
   </div>
   <div class="academic-detail">
     <strong>Bachelor's in Mechanical Engineering</strong>
-    <p>Superior University, Lahore, Pakistan</p>
+    <p>Superior College Lahore, Pakistan · 2019–2023</p>
   </div>
 </section>
 
 <section class="academic-home-section">
   <h2>Research Experience</h2>
   <div class="academic-detail">
-    <strong>Graduate Researcher</strong>
-    <p>NDE &amp; SHM Laboratory, Changwon National University</p>
+    <strong>Graduate Research Assistant</strong>
+    <p>NDE &amp; SHM Laboratory, Changwon National University · 2024–2026</p>
     <p>Ultrasonic guided-wave imaging, experimental investigations, finite element simulations, and physics-informed inverse methods for structural defect localization.</p>
   </div>
 </section>
 
 <section class="academic-home-section">
   <h2>Honors and Awards</h2>
+  <p>BK21 competitive fully funded M.Sc. scholarship, Changwon National University (2024–2026).</p>
   <p>TOP5 Scholarship, Changwon National University.</p>
 </section>
 
 <section class="academic-home-section">
+  <h2>Selected Publication</h2>
+  <p><strong>Ali Asad Raza</strong>, Muhammed Aslam, and Jaesun Lee. “Phase-Based Guided-Wave Imaging in Plates Using Band-Averaged Cross-Spectral Features and RAPID Mapping.” <em>Structural Control and Health Monitoring</em>, 2026. <a href="https://doi.org/10.1155/stc/3762985">DOI</a></p>
+</section>
+
+<section class="academic-home-section">
   <h2>Conference Presentations</h2>
-  <p>Research presentations at three domestic conferences and the international ASPEN conference in Taiwan.</p>
+  <p>Three oral presentations and one poster presentation at KSMPE and KSNT in South Korea and ASPEN in Taiwan (2025–2026). <a href="/cv/">See full presentation list in CV.</a></p>
 </section>
 
 <section class="academic-home-section">
   <h2>Contact</h2>
   <p>I welcome opportunities for research collaboration, scientific discussions, and the exchange of ideas.</p>
+  <p>Email: <a href="mailto:20247292@gs.cwnu.ac.kr">20247292@gs.cwnu.ac.kr</a></p>
   <p><a href="https://github.com/ali-asad-raza">GitHub profile</a> · <a href="https://sites.google.com/view/ndeshmlab">Laboratory website</a></p>
 </section>
