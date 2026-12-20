@@ -21,6 +21,17 @@ html { overflow-x: clip; }
 .research-step { border: 1px solid var(--global-divider-color); border-top: 3px solid #367a97; border-radius: 5px; padding: .8rem .65rem; text-align: center; font-size: .95rem; font-weight: 500; background-color: var(--global-bg-color); }
 .research-credit { margin-top: 1.2rem; font-size: .75rem; color: var(--global-text-color-light); }
 @media(max-width: 575px) { .post-header { min-height:190px; padding:1.75rem 0; } .research-process { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+.research-gallery { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:1.25rem; margin:1.5rem 0 1rem; }
+.research-gallery figure { grid-column:span 2; margin:0; min-width:0; }
+.research-gallery figure:nth-child(n+4) { grid-column:span 3; }
+.research-gallery a.figure-link { display:block; background:#fff; border:1px solid var(--global-divider-color); border-radius:4px; padding:.55rem; overflow:hidden; }
+.research-gallery img { display:block; width:100%; height:245px; object-fit:contain; }
+.research-gallery figure:nth-child(n+4) img { height:310px; }
+.research-gallery figcaption { color:var(--global-text-color); font-size:.86rem; line-height:1.45; margin:.5rem 0 0; text-align:center; }
+.research-gallery-source { font-size:.83rem; line-height:1.65; margin-bottom:1rem; }
+@media(max-width:767px){ .research-gallery {grid-template-columns:repeat(2,minmax(0,1fr));} .research-gallery figure,.research-gallery figure:nth-child(n+4){grid-column:span 1;} .research-gallery img,.research-gallery figure:nth-child(n+4) img{height:220px;} }
+@media(max-width:480px){ .research-gallery{grid-template-columns:1fr;} .research-gallery img,.research-gallery figure:nth-child(n+4) img{height:auto;max-height:320px;} }
 </style>
 
 <p class="research-intro">My research focuses on non-destructive evaluation (NDE) and structural health monitoring (SHM), combining ultrasonic guided-wave physics, signal processing, numerical modelling, and physics-informed machine learning to investigate defect detection, localization, and characterization in engineering structures.</p>
@@ -48,6 +59,29 @@ html { overflow-x: clip; }
     <li>Cross-spectral features and phase-sensitive damage indicators</li>
     <li>Probabilistic imaging and defect localization using RAPID mapping</li>
   </ul>
+<div class="research-gallery" aria-label="Selected figures from my published research">
+  <figure>
+    <a class="figure-link" href="https://www.researchgate.net/publication/412354328/figure/fig1/AS:11431282359661806@1787033693582/Schematic-of-the-numerical-model-geometry-showing-a-square-aluminum-plate-with-a_W640.jpg" target="_blank" rel="noopener"><img src="https://www.researchgate.net/publication/412354328/figure/fig1/AS:11431282359661806@1787033693582/Schematic-of-the-numerical-model-geometry-showing-a-square-aluminum-plate-with-a_W640.jpg" alt="Numerical model and circular sensor layout" referrerpolicy="no-referrer" decoding="async"></a>
+    <figcaption><strong>Figure 1.</strong> Numerical model and circular sensor layout</figcaption>
+  </figure>
+  <figure>
+    <a class="figure-link" href="https://www.researchgate.net/publication/412354328/figure/fig8/AS:11431282359507217@1787033698553/Reduced-sensor-array-configurations-for-the-10mm-defect-case-a-16-sensor-array-with_W640.jpg" target="_blank" rel="noopener"><img src="https://www.researchgate.net/publication/412354328/figure/fig8/AS:11431282359507217@1787033698553/Reduced-sensor-array-configurations-for-the-10mm-defect-case-a-16-sensor-array-with_W640.jpg" alt="Reduced sensor configurations" referrerpolicy="no-referrer" decoding="async"></a>
+    <figcaption><strong>Figure 8.</strong> Reduced sensor configurations</figcaption>
+  </figure>
+  <figure>
+    <a class="figure-link" href="https://www.researchgate.net/publication/412354328/figure/fig15/AS:11431282359514570@1787033702700/Experimental-setup-showing-the-circular-PZT-sensor-array-bonded-to-the-aluminum-plate_W640.jpg" target="_blank" rel="noopener"><img src="https://www.researchgate.net/publication/412354328/figure/fig15/AS:11431282359514570@1787033702700/Experimental-setup-showing-the-circular-PZT-sensor-array-bonded-to-the-aluminum-plate_W640.jpg" alt="Experimental setup and acquisition system" referrerpolicy="no-referrer" decoding="async"></a>
+    <figcaption><strong>Figure 15.</strong> Experimental setup and acquisition system</figcaption>
+  </figure>
+  <figure>
+    <a class="figure-link" href="https://www.researchgate.net/publication/412354328/figure/fig3/AS:11431282359310518@1787033694414/a-Time-domain-comparison-of-the-reference-and-defective-signals-for-path-T1-R19_W640.jpg" target="_blank" rel="noopener"><img src="https://www.researchgate.net/publication/412354328/figure/fig3/AS:11431282359310518@1787033694414/a-Time-domain-comparison-of-the-reference-and-defective-signals-for-path-T1-R19_W640.jpg" alt="Phase shift and BACP feature analysis" referrerpolicy="no-referrer" decoding="async"></a>
+    <figcaption><strong>Figure 3.</strong> Phase shift and BACP feature analysis</figcaption>
+  </figure>
+  <figure>
+    <a class="figure-link" href="https://www.researchgate.net/publication/412354328/figure/fig5/AS:11431282359514552@1787033696017/Localization-results-for-Damage-Case-1-10mm-defect-a-maximum-BACP-paths-from-all_W640.jpg" target="_blank" rel="noopener"><img src="https://www.researchgate.net/publication/412354328/figure/fig5/AS:11431282359514552@1787033696017/Localization-results-for-Damage-Case-1-10mm-defect-a-maximum-BACP-paths-from-all_W640.jpg" alt="BACP-guided RAPID localization results" referrerpolicy="no-referrer" decoding="async"></a>
+    <figcaption><strong>Figure 5.</strong> BACP-guided RAPID localization results</figcaption>
+  </figure>
+</div>
+<p class="research-gallery-source">Reproduced from Ali Asad Raza, Mohammed Aslam, and Jaesun Lee, <a href="https://doi.org/10.1155/stc/3762985"><em>Phase-Based Guided-Wave Imaging in Plates Using Band-Averaged Cross-Spectral Features and RAPID Mapping</em></a>, <em>Structural Control and Health Monitoring</em> (2026), Article 3762985. © 2026 the authors. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Figures displayed as published via <a href="https://www.researchgate.net/publication/412354328_Phase-Based_Guided-Wave_Imaging_in_Plates_Using_Band-Averaged_Cross-Spectral_Features_and_RAPID_Mapping">ResearchGate</a>.</p>
   <p class="mt-3"><a href="{{ '/publications/' | relative_url }}">Related journal article</a></p>
 </section>
 
