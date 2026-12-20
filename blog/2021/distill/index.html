@@ -79,6 +79,21 @@
             }
           }
     </script> </d-front-matter> <style>
+  /* Keep the footer at the viewport bottom on short pages, in normal flow on long pages. */
+  body.sticky-bottom-footer {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    box-sizing: border-box;
+  }
+  body.sticky-bottom-footer > .container.mt-5 {
+    flex: 1 0 auto;
+  }
+  body.sticky-bottom-footer > footer.sticky-bottom {
+    flex: 0 0 auto;
+    position: static;
+  }
   #navbar > .container {
     max-width: none !important;
     width: 100%;
