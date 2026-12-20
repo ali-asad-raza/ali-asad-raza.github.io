@@ -23,17 +23,17 @@ latest_posts:
 
 <style>
   html { overflow-x: clip; }
-  .container.mt-5:has(> .post > .post-header) { margin-top: 0 !important; }
   .post-header {
     position: relative;
     isolation: isolate;
+    top: -3rem;
     min-height: 255px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     color: #fff;
     padding: 3rem 0;
-    margin-bottom: 2rem;
+    margin-bottom: -1rem;
   }
   .post-header::before {
     content: "";
