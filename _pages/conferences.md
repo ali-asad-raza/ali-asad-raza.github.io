@@ -28,5 +28,5 @@ html { overflow-x: clip; }
 <ol class="conference-list" reversed start="3">
 <li value="3"><strong>Lamb Wave Phase Response Analysis for Defect Localization in Plate Structures</strong><br>ASPEN, Taiwan &middot; November 2025 &middot; Oral presentation</li>
 <li value="2"><strong>A Phase-Driven Ultrasonic Wave Imaging Framework for Defect Localization in Plate-Like Structures</strong><br>KSNT, South Korea &middot; November 2025 &middot; Oral presentation</li>
-<li value="1"><strong>Lamb Wave Phase Response Analysis for Defect Localization in Plates and Future Directions in Ultrasonic Visualization Using Machine Learning</strong><br>KSNT, South Korea &middot; May 2025 &middot; Poster presentation</li>
+<li value="1"><strong>Lamb Wave Phase Response Analysis for Defect Localization in Plates and Future Directions in Ultrasonic Visualization Using Machine Learning</strong><br>KSNT, South Korea &middot; May 2025 &middot; Poster presentation &nbsp; <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12265503" target="_blank" rel="noopener noreferrer">Link <i class="fas fa-external-link-alt" aria-hidden="true"></i></a></li>
 </ol>
