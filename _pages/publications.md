@@ -80,8 +80,9 @@ html { overflow-x: clip; }
 
 <h3 class="publication-year">2026</h3>
 
+<!-- Keep the newest article first; assign each new article the next unused number. -->
 <ol class="publication-list" reversed start="1">
-  <li>
+  <li value="1">
     <strong>Ali Asad Raza</strong>, Mohammed Aslam, and Jaesun Lee.
     <span class="citation-title">Phase-Based Guided-Wave Imaging in Plates Using Band-Averaged Cross-Spectral Features and RAPID Mapping.</span>
     <span class="citation-details"><em>Structural Control and Health Monitoring</em>, 2026, Volume 2026, Issue 1, Article 3762985.</span>
