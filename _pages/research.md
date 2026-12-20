@@ -81,7 +81,8 @@ html { overflow-x: clip; }
     <figcaption><strong>Figure 5.</strong> BACP-guided RAPID localization results</figcaption>
   </figure>
 </div>
-<p class="research-gallery-source">Reproduced from Ali Asad Raza, Mohammed Aslam, and Jaesun Lee, <a href="https://doi.org/10.1155/stc/3762985"><em>Phase-Based Guided-Wave Imaging in Plates Using Band-Averaged Cross-Spectral Features and RAPID Mapping</em></a>, <em>Structural Control and Health Monitoring</em> (2026), Article 3762985. © 2026 the authors. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Figures displayed as published via <a href="https://www.researchgate.net/publication/412354328_Phase-Based_Guided-Wave_Imaging_in_Plates_Using_Band-Averaged_Cross-Spectral_Features_and_RAPID_Mapping">ResearchGate</a>.</p>
+<p class="research-gallery-summary" style="text-align:center;font-size:1.15rem;line-height:1.6;margin:1.3rem 0 .7rem;"><strong>Phase-based guided-wave imaging for defect localization in plate structures – combining band-averaged cross-spectral phase features with RAPID probabilistic mapping to achieve compact, high-contrast localization with lower error and reduced sensitivity to amplitude and time-of-flight variations.</strong></p>
+<p class="research-gallery-source" style="text-align:center;">Figures: <a href="https://doi.org/10.1155/stc/3762985">Raza, Aslam &amp; Lee (2026)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
   <p class="mt-3"><a href="{{ '/publications/' | relative_url }}">Related journal article</a></p>
 </section>
 
