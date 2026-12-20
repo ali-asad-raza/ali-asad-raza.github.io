@@ -22,12 +22,29 @@ latest_posts:
 ---
 
 <style>
+  html { overflow-x: clip; }
+  .container.mt-5:has(> .post > .post-header) { margin-top: 0 !important; }
   .post-header {
-    background: linear-gradient(115deg, #122c45 0%, #205377 65%, #296b80 100%);
+    position: relative;
+    isolation: isolate;
+    min-height: 255px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     color: #fff;
-    border-radius: 10px;
-    padding: 2.5rem 2rem;
+    padding: 3rem 0;
     margin-bottom: 2rem;
+  }
+  .post-header::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 auto 0 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    background:
+      radial-gradient(ellipse at 90% 10%, rgba(86, 181, 198, .22), transparent 50%),
+      linear-gradient(115deg, #122c45 0%, #205377 65%, #296b80 100%);
   }
   .post-header .post-title { color: #fff; margin-bottom: .5rem; }
   .post-header .desc { color: #dceaf3; margin-bottom: 0; line-height: 1.6; }
@@ -39,7 +56,7 @@ latest_posts:
   .academic-detail { margin-bottom: 1.2rem; }
   .academic-detail p { margin: .25rem 0; }
   @media (max-width: 575px) {
-    .post-header { padding: 1.75rem 1.25rem; }
+    .post-header { min-height: 210px; padding: 2rem 0; }
     .research-interests { grid-template-columns: 1fr; }
   }
 </style>
