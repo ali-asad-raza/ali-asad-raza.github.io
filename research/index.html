@@ -54,8 +54,11 @@ html { overflow-x: clip; }
 .post-header .post-title { color: #fff !important; font-size: clamp(2rem,4vw,3rem); font-weight: 600; letter-spacing: .01em; margin: 0; text-shadow: 0 2px 12px rgba(0,0,0,.38); }
 .post-header .desc { display: none; }
 .research-intro { font-size: 1.05rem; line-height: 1.8; margin: 0 0 2rem; }
-.research-area { padding: 1.25rem 0 1.4rem; border-top: 1px solid var(--global-divider-color); }
-.research-area h2 { font-size: 1.4rem; font-weight: 600; margin: 0 0 .8rem; }
+.research-area { padding: 0 0 1.15rem; margin: 2.1rem 0 1.8rem; border: 0; }
+.research-area > h2 { position: relative; isolation: isolate; padding: 1.15rem 0; font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 600; line-height: 1.4; margin: 0 0 1.45rem; color: var(--global-text-color); }
+.research-area > h2::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background-color: var(--global-bg-color); background-color: color-mix(in srgb, var(--global-bg-color) 92%, #50728a 8%); border-block: 1px solid var(--global-divider-color); }
+.research-area + .research-area { margin-top: 2.5rem; }
+@media (max-width: 575px) { .research-area { margin-top: 1.5rem; } .research-area > h2 { padding: .95rem 0; margin-bottom: 1.1rem; } .research-area + .research-area { margin-top: 1.8rem; } }
 .research-area p { line-height: 1.75; margin: 0 0 .6rem; }
 .research-area ul { margin-bottom: 0; line-height: 1.75; }
 .research-process { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .65rem; margin: 1rem 0 1.8rem; }
