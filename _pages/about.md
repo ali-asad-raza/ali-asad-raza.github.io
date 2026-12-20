@@ -152,10 +152,3 @@ My academic and research interests focus on developing advanced methodologies fo
   <p>BK21 competitive fully funded M.Sc. scholarship, Changwon National University (2024–2026).</p>
   <p>TOP5 Scholarship, Changwon National University.</p>
 </section>
-
-<section class="academic-home-section">
-  <h2>Contact</h2>
-  <p>I welcome opportunities for research collaboration, scientific discussions, and the exchange of ideas.</p>
-  <p>Email: <a href="mailto:20247292@gs.cwnu.ac.kr">20247292@gs.cwnu.ac.kr</a></p>
-  <p><a href="https://github.com/ali-asad-raza">GitHub profile</a> · <a href="https://sites.google.com/view/ndeshmlab">Laboratory website</a></p>
-</section>
