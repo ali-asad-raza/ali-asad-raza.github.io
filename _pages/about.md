@@ -109,7 +109,7 @@ Welcome to my profile! I am a graduate researcher in Smart Manufacturing Enginee
 
 My academic and research interests focus on developing advanced methodologies for defect detection, localization, and characterization in engineering structures. My research integrates wave propagation mechanics, ultrasonic sensing, signal processing, numerical simulations, and physics-informed machine learning to develop accurate and reliable techniques for non-destructive evaluation and structural health monitoring.
 
-[Contact](/contact/)
+[↗ Contact](/contact/)
 
 <section class="academic-home-section">
   <h2>Research Interests</h2>
