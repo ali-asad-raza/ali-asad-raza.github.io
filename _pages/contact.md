@@ -42,6 +42,7 @@ nav_order: 6
     <h2>Contact Information</h2>
     <p class="contact-email"><i class="fas fa-envelope" aria-hidden="true"></i> &nbsp;<a href="mailto:20247292@gs.cwnu.ac.kr">20247292@gs.cwnu.ac.kr</a></p>
     <p><i class="fab fa-linkedin" aria-hidden="true"></i> &nbsp;<a href="https://www.linkedin.com/in/ali-asad-raza-7a2b2229b/">LinkedIn</a></p>
+    <p><i class="fas fa-file-alt" aria-hidden="true"></i> &nbsp;<a href="{{ '/cv/' | relative_url }}">CV</a></p>
   </section>
   <section>
     <h2>Research Profiles</h2>
