@@ -15,9 +15,7 @@ description: > # the ">" symbol means to ignore newlines until "footer_text:"
     non-destructive evaluation, structural health monitoring,
     ultrasonic guided waves, and physics-informed machine learning.
 footer_text: >
-  Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
+  NDE &amp; SHM Laboratory | Changwon National University | Email: <a href="mailto:20247292@gs.cwnu.ac.kr">20247292@gs.cwnu.ac.kr</a>
 keywords: structural health monitoring, non-destructive evaluation, ultrasonic guided waves, defect imaging, signal processing, physics-informed machine learning # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -100,7 +98,7 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 posts_in_search: true
