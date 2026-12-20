@@ -154,16 +154,6 @@ My academic and research interests focus on developing advanced methodologies fo
 </section>
 
 <section class="academic-home-section">
-  <h2>Selected Publication</h2>
-  <p><strong>Ali Asad Raza</strong>, Muhammed Aslam, and Jaesun Lee. “Phase-Based Guided-Wave Imaging in Plates Using Band-Averaged Cross-Spectral Features and RAPID Mapping.” <em>Structural Control and Health Monitoring</em>, 2026. <a href="https://doi.org/10.1155/stc/3762985">DOI</a></p>
-</section>
-
-<section class="academic-home-section">
-  <h2>Conference Presentations</h2>
-  <p>Three oral presentations and one poster presentation at KSMPE and KSNT in South Korea and ASPEN in Taiwan (2025–2026). <a href="/cv/">See full presentation list in CV.</a></p>
-</section>
-
-<section class="academic-home-section">
   <h2>Contact</h2>
   <p>I welcome opportunities for research collaboration, scientific discussions, and the exchange of ideas.</p>
   <p>Email: <a href="mailto:20247292@gs.cwnu.ac.kr">20247292@gs.cwnu.ac.kr</a></p>
