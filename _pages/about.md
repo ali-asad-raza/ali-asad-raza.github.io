@@ -130,7 +130,7 @@ My academic and research interests focus on developing advanced methodologies fo
   <div class="academic-detail">
     <strong>M.Sc. in Mechatronics (Smart Manufacturing)</strong>
     <p>Changwon National University, South Korea · Expected February 2027</p>
-    <p>Research focus: Phase-based features and neural-network scattering inversion for guided-wave defect imaging.</p>
+    <p>Thesis Title: Guided-Wave-Based Accurate Defect Imaging Using Phase-Based Features and Neural Coherent Scattering Inversion</p>
   </div>
   <div class="academic-detail">
     <strong>Bachelor's in Mechanical Engineering</strong>
@@ -142,7 +142,7 @@ My academic and research interests focus on developing advanced methodologies fo
   <h2>Research Experience</h2>
   <div class="academic-detail">
     <strong>Graduate Research Assistant</strong>
-    <p>NDE &amp; SHM Laboratory, Changwon National University · 2024–2026</p>
+    <p>NDE &amp; SHM Laboratory, Changwon National University · Sep 2024 – Present</p>
     <p>Ultrasonic guided-wave imaging, experimental investigations, finite element simulations, and physics-informed inverse methods for structural defect localization.</p>
   </div>
 </section>
