@@ -3,19 +3,33 @@
     --max-content-width: 930px;
   }
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://ali-asad-raza.github.io/"> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">home <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/people/">people </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">submenus </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/books/">bookshelf</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/blog/">blog</a> </div> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> <span class="font-weight-bold">Ali Asad</span> Raza </h1> <p class="desc">Graduate Researcher · Smart Manufacturing Engineering · Changwon National University, South Korea</p> </header> <article> <div class="profile float-left"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/ali_asad_raza-480.webp 480w,/assets/img/ali_asad_raza-800.webp 800w,/assets/img/ali_asad_raza-1400.webp 1400w," type="image/webp" sizes="(min-width: 930px) 270.0px, (min-width: 576px) 30vw, 95vw"> <img src="/assets/img/ali_asad_raza.jpg?v=5aa89451207336204c0ea31b8093e534" class="img-fluid z-depth-1 rounded" width="100%" height="auto" alt="ali_asad_raza.jpg" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </source></picture> </figure> <div class="more-info"> <p>NDE &amp; SHM Laboratory</p> <p>Changwon National University</p> <p>South Korea</p> </div> </div> <div class="clearfix"> <style>
-  html, html[data-theme="dark"] {
-    --global-bg-color: #ffffff;
-    --global-text-color: #243348;
-    --global-theme-color: #176087;
-    --global-hover-color: #0c3e60;
-    --global-divider-color: #dce5ed;
-    --global-footer-bg-color: #f1f5f8;
-    --global-footer-text-color: #536376;
-    --global-footer-link-color: #176087;
+  html {
+    --portfolio-bg: #ffffff;
+    --portfolio-text: #243348;
+    --portfolio-heading: #173451;
+    --portfolio-muted: #536376;
+    --portfolio-subtitle: #405e77;
+    --portfolio-accent: #176087;
+    --portfolio-border: #dce5ed;
+    --portfolio-footer: #f1f5f8;
+    --portfolio-hero: radial-gradient(ellipse at 90% 20%, rgba(120, 180, 210, .30), transparent 50%), radial-gradient(ellipse at 75% 110%, rgba(49, 121, 170, .14), transparent 45%), linear-gradient(110deg, #f7fafc 0%, #e9f3fa 55%, #d5e8f3 100%);
     overflow-x: clip;
   }
-  body { background-color: #ffffff; color: #243348; }
-  .navbar { background-color: #ffffff; border-bottom: 1px solid #e2e8ef; }
+  html[data-theme="dark"] {
+    --portfolio-bg: #1c1c1d;
+    --portfolio-text: #e0e7ee;
+    --portfolio-heading: #f3f7fb;
+    --portfolio-muted: #a9b8c8;
+    --portfolio-subtitle: #ccdfed;
+    --portfolio-accent: #79c5eb;
+    --portfolio-border: #394653;
+    --portfolio-footer: #252c34;
+    --portfolio-hero: radial-gradient(ellipse at 90% 20%, rgba(86, 181, 198, .18), transparent 50%), linear-gradient(110deg, #122c45 0%, #205377 65%, #296b80 100%);
+  }
+  body { background-color: var(--portfolio-bg); color: var(--portfolio-text); }
+  .navbar { background-color: var(--portfolio-bg); border-bottom: 1px solid var(--portfolio-border); }
+  .post a, footer a { color: var(--portfolio-accent); }
+  .navbar .nav-item.active .nav-link, .navbar .nav-link.active { color: var(--portfolio-accent); }
   .post-header {
     position: relative;
     isolation: isolate;
@@ -24,7 +38,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    color: #173451;
+    color: var(--portfolio-heading);
     padding: 3rem 0;
     margin-bottom: -1rem;
   }
@@ -35,33 +49,30 @@
     inset: 0 auto 0 50%;
     width: 100vw;
     transform: translateX(-50%);
-    background:
-      radial-gradient(ellipse at 90% 20%, rgba(120, 180, 210, .30), transparent 50%),
-      radial-gradient(ellipse at 75% 110%, rgba(49, 121, 170, .14), transparent 45%),
-      linear-gradient(110deg, #f7fafc 0%, #e9f3fa 55%, #d5e8f3 100%);
-    border-bottom: 1px solid #d3e4ef;
+    background: var(--portfolio-hero);
+    border-bottom: 1px solid var(--portfolio-border);
   }
   .post-header .post-title {
     font-size: clamp(2rem, 3.5vw, 3rem);
     font-weight: 500;
     letter-spacing: -.035em;
-    color: #173451;
+    color: var(--portfolio-heading);
     margin-bottom: .7rem;
   }
-  .post-header .desc { color: #405e77; margin-bottom: 0; line-height: 1.65; }
-  .post article { line-height: 1.75; }
-  .post article h2 { color: #173451; font-size: 1.5rem; font-weight: 600; letter-spacing: -.015em; }
-  .profile img { border: 1px solid #e0e8ef; border-radius: 8px; box-shadow: 0 8px 22px rgba(27, 60, 86, .09); }
-  .profile .more-info { font-family: inherit; font-size: .87rem; line-height: 1.5; color: #536376; }
+  .post-header .post-title span { color: inherit; }
+  .post-header .desc { color: var(--portfolio-subtitle); margin-bottom: 0; line-height: 1.65; }
+  .post article { line-height: 1.75; color: var(--portfolio-text); }
+  .post article h2 { color: var(--portfolio-heading); font-size: 1.5rem; font-weight: 600; letter-spacing: -.015em; }
+  .profile img { border: 1px solid var(--portfolio-border); border-radius: 8px; box-shadow: 0 8px 22px rgba(27, 60, 86, .09); }
+  .profile .more-info { font-family: inherit; font-size: .87rem; line-height: 1.5; color: var(--portfolio-muted); }
   .profile .more-info p { margin: .2rem 0; }
-  .academic-home-section { clear: both; padding-top: 1.6rem; margin-top: 1.8rem; border-top: 1px solid #dce5ed; }
+  .academic-home-section { clear: both; padding-top: 1.6rem; margin-top: 1.8rem; border-top: 1px solid var(--portfolio-border); }
   .academic-home-section h2 { margin-bottom: 1rem; }
   .research-interests { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .65rem 1.6rem; padding-left: 1.2rem; }
-  .research-interests li::marker { color: #176087; }
+  .research-interests li::marker { color: var(--portfolio-accent); }
   .academic-detail { margin-bottom: 1.2rem; }
   .academic-detail p { margin: .25rem 0; }
-  footer { background: #f1f5f8; color: #536376; border-top: 1px solid #dce5ed; }
-  footer a { color: #176087; }
+  footer { background: var(--portfolio-footer); color: var(--portfolio-muted); border-top: 1px solid var(--portfolio-border); }
   @media (max-width: 575px) {
     .post-header { min-height: 210px; padding: 2rem 0; }
     .research-interests { grid-template-columns: 1fr; }
