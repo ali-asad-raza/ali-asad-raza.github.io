@@ -30,7 +30,7 @@ nav_order: 6
       <p>Non-Destructive Evaluation and Structural Health Monitoring (NDE &amp; SHM) Laboratory</p>
       <p>Changwon National University</p>
       <p>Changwon, South Korea</p>
-      <p><a href="https://sites.google.com/view/ndeshmlab">NDE &amp; SHM Laboratory website</a></p>
+      <p><a href="https://sites.google.com/view/ndeshmlab/members">NDE &amp; SHM Laboratory website</a></p>
     </address>
   </section>
   <section>
