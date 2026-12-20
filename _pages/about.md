@@ -22,7 +22,19 @@ latest_posts:
 ---
 
 <style>
-  html { overflow-x: clip; }
+  html, html[data-theme="dark"] {
+    --global-bg-color: #ffffff;
+    --global-text-color: #243348;
+    --global-theme-color: #176087;
+    --global-hover-color: #0c3e60;
+    --global-divider-color: #dce5ed;
+    --global-footer-bg-color: #f1f5f8;
+    --global-footer-text-color: #536376;
+    --global-footer-link-color: #176087;
+    overflow-x: clip;
+  }
+  body { background-color: #ffffff; color: #243348; }
+  .navbar { background-color: #ffffff; border-bottom: 1px solid #e2e8ef; }
   .post-header {
     position: relative;
     isolation: isolate;
@@ -31,7 +43,7 @@ latest_posts:
     display: flex;
     flex-direction: column;
     justify-content: center;
-    color: #fff;
+    color: #173451;
     padding: 3rem 0;
     margin-bottom: -1rem;
   }
@@ -43,18 +55,32 @@ latest_posts:
     width: 100vw;
     transform: translateX(-50%);
     background:
-      radial-gradient(ellipse at 90% 10%, rgba(86, 181, 198, .22), transparent 50%),
-      linear-gradient(115deg, #122c45 0%, #205377 65%, #296b80 100%);
+      radial-gradient(ellipse at 90% 20%, rgba(120, 180, 210, .30), transparent 50%),
+      radial-gradient(ellipse at 75% 110%, rgba(49, 121, 170, .14), transparent 45%),
+      linear-gradient(110deg, #f7fafc 0%, #e9f3fa 55%, #d5e8f3 100%);
+    border-bottom: 1px solid #d3e4ef;
   }
-  .post-header .post-title { color: #fff; margin-bottom: .5rem; }
-  .post-header .desc { color: #dceaf3; margin-bottom: 0; line-height: 1.6; }
-  .profile .more-info { font-family: inherit; font-size: .87rem; line-height: 1.5; }
+  .post-header .post-title {
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 500;
+    letter-spacing: -.035em;
+    color: #173451;
+    margin-bottom: .7rem;
+  }
+  .post-header .desc { color: #405e77; margin-bottom: 0; line-height: 1.65; }
+  .post article { line-height: 1.75; }
+  .post article h2 { color: #173451; font-size: 1.5rem; font-weight: 600; letter-spacing: -.015em; }
+  .profile img { border: 1px solid #e0e8ef; border-radius: 8px; box-shadow: 0 8px 22px rgba(27, 60, 86, .09); }
+  .profile .more-info { font-family: inherit; font-size: .87rem; line-height: 1.5; color: #536376; }
   .profile .more-info p { margin: .2rem 0; }
-  .academic-home-section { clear: both; padding-top: 1.6rem; margin-top: 1.8rem; border-top: 1px solid var(--global-divider-color); }
-  .academic-home-section h2 { font-size: 1.45rem; font-weight: 600; margin-bottom: 1rem; }
-  .research-interests { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem 1.6rem; padding-left: 1.2rem; }
+  .academic-home-section { clear: both; padding-top: 1.6rem; margin-top: 1.8rem; border-top: 1px solid #dce5ed; }
+  .academic-home-section h2 { margin-bottom: 1rem; }
+  .research-interests { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .65rem 1.6rem; padding-left: 1.2rem; }
+  .research-interests li::marker { color: #176087; }
   .academic-detail { margin-bottom: 1.2rem; }
   .academic-detail p { margin: .25rem 0; }
+  footer { background: #f1f5f8; color: #536376; border-top: 1px solid #dce5ed; }
+  footer a { color: #176087; }
   @media (max-width: 575px) {
     .post-header { min-height: 210px; padding: 2rem 0; }
     .research-interests { grid-template-columns: 1fr; }
