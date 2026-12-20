@@ -23,6 +23,8 @@ nav_order: 6
   .academic-contact .contact-email { overflow-wrap: anywhere; }
   .academic-contact .contact-links { display: flex; flex-wrap: wrap; gap: .7rem 1.35rem; list-style: none; padding-left: 0; }
   .academic-contact .contact-links i { margin-right: .35rem; }
+  .academic-contact .lab-map { display: block; width: 100%; height: 340px; border: 1px solid var(--global-divider-color); border-radius: 6px; margin: 1rem 0 .6rem; }
+  @media (max-width: 575px) { .academic-contact .lab-map { height: 280px; } }
 </style>
 
 <div class="academic-contact">
@@ -54,5 +56,16 @@ nav_order: 6
       <li><a href="https://www.researchgate.net/profile/Raza-Ali-Asad"><i class="ai ai-researchgate" aria-hidden="true"></i> ResearchGate</a></li>
       <li><a href="https://github.com/ali-asad-raza"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
     </ul>
+  </section>
+  <section class="laboratory-location">
+    <h2>Laboratory Location</h2>
+    <address>
+      <p><strong>NDE &amp; SHM Laboratory</strong></p>
+      <p>Room 50210, Engineering Building 50, School of Mechanical Engineering</p>
+      <p>Changwon National University, 20 Changwondaehak-ro, Uichang-gu, Changwon-si, Gyeongsangnam-do 51140, South Korea</p>
+      <p lang="ko">경상남도 창원시 의창구 창원대학로 20 창원대학교 기계공학부 50호관 50210호</p>
+    </address>
+    <iframe class="lab-map" src="https://maps.google.com/maps?q=%EC%B0%BD%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90%20%EA%B3%B5%EB%8C%80%EC%8B%A4%ED%97%981%EB%8F%99%2C%20%EC%B0%BD%EC%9B%90%EC%8B%9C%2C%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD&amp;z=17&amp;hl=en&amp;output=embed" title="Map of Changwon National University Engineering Building 50" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%B0%BD%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90%20%EA%B3%B5%EB%8C%80%EC%8B%A4%ED%97%981%EB%8F%99&amp;query_place_id=ChIJ-TMTGq3NaDURC0wBGhxx0pg" target="_blank" rel="noopener noreferrer">Open in Google Maps <i class="fas fa-external-link-alt" aria-hidden="true"></i></a></p>
   </section>
 </div>
