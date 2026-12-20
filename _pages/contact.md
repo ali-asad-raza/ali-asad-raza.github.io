@@ -43,6 +43,8 @@ nav_order: 6
     <ul class="contact-links">
       <li><a href="https://orcid.org/0009-0009-1756-8587"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a></li>
       <li><a href="https://scholar.google.com/citations?user=CypdlrUAAAAJ&amp;hl=en"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></li>
+      <li><a href="https://www.scopus.com/authid/detail.uri?authorId=60795964700"><i class="ai ai-scopus" aria-hidden="true"></i> Scopus</a></li>
+      <li><a href="https://www.webofscience.com/wos/author/record/QMQ-1966-2026"><i class="ai ai-clarivate" aria-hidden="true"></i> Web of Science</a></li>
       <li><a href="https://www.researchgate.net/profile/Raza-Ali-Asad"><i class="ai ai-researchgate" aria-hidden="true"></i> ResearchGate</a></li>
       <li><a href="https://github.com/ali-asad-raza"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
     </ul>
