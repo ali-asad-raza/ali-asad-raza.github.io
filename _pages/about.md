@@ -109,7 +109,7 @@ Welcome to my profile! I am a graduate researcher in Smart Manufacturing Enginee
 
 My academic and research interests focus on developing advanced methodologies for defect detection, localization, and characterization in engineering structures. My research integrates wave propagation mechanics, ultrasonic sensing, signal processing, numerical simulations, and physics-informed machine learning to develop accurate and reliable techniques for non-destructive evaluation and structural health monitoring.
 
-[ORCID](https://orcid.org/0009-0009-1756-8587) · [ResearchGate](https://www.researchgate.net/profile/Raza-Ali-Asad) · [LinkedIn](https://www.linkedin.com/in/ali-asad-raza-7a2b2229b/) · [GitHub](https://github.com/ali-asad-raza) · [CV](/cv/)
+[ORCID](https://orcid.org/0009-0009-1756-8587) · [Google Scholar](https://scholar.google.com/citations?user=CypdlrUAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Raza-Ali-Asad) · [LinkedIn](https://www.linkedin.com/in/ali-asad-raza-7a2b2229b/) · [GitHub](https://github.com/ali-asad-raza)
 
 <section class="academic-home-section">
   <h2>Research Interests</h2>
