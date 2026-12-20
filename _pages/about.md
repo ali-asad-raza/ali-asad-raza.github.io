@@ -10,8 +10,7 @@ profile:
   image_circular: false
   more_info: >
     <p>NDE &amp; SHM Laboratory</p>
-    <p>Changwon National University</p>
-    <p>South Korea</p>
+    <p>Changwon National University, South Korea</p>
 
 selected_papers: false
 social: false
