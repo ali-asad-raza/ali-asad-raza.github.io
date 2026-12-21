@@ -140,6 +140,7 @@ My academic and research interests focus on developing advanced methodologies fo
   <div class="academic-detail">
     <strong>Bachelor's in Mechanical Engineering</strong>
     <p>Superior College Lahore, Pakistan · 2019–2023</p>
+    <p>Final-Year Project: Design, Manufacturing, and Testing of Tractor Engine Connecting Rods.</p>
   </div>
 </section>
 
