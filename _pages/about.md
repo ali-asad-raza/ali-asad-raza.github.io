@@ -154,7 +154,7 @@ My academic and research interests focus on developing advanced methodologies fo
 </section>
 
 <section class="academic-home-section">
-  <h2>Honors and Awards</h2>
+  <h2>Scholarships</h2>
   <p>BK21 competitive fully funded M.Sc. scholarship, Changwon National University (2024–2026).</p>
   <p>TOP5 Scholarship, Changwon National University.</p>
 </section>
