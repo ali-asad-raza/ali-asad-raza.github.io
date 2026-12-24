@@ -8,7 +8,7 @@ nav: false
 <style>
 html { overflow-x: clip; }
 .post-header { position:relative; isolation:isolate; top:-3rem; min-height:255px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:2.5rem 0; margin-bottom:-1rem; color:#fff; }
-.post-header::before {content:""; position:absolute; z-index:-1; inset:0 auto 0 50%; width:100vw; transform:translateX(-50%);background-color:#22394b; background-image:linear-gradient(90deg,rgba(16,34,51,.68),rgba(16,34,51,.45),rgba(16,34,51,.68)),url("https://images.unsplash.com/photo-1508169351866-777fc0047ac5?auto=format&fit=crop&w=1920&q=85"); background-size:cover;background-position:center,center 55%;}
+.post-header::before {content:""; position:absolute; z-index:-1; inset:0 auto 0 50%; width:100vw; transform:translateX(-50%);background-color:#22394b; background-image:linear-gradient(90deg,rgba(16,34,51,.68),rgba(16,34,51,.45),rgba(16,34,51,.68)),url("/assets/img/open-book.avif"); background-size:cover;background-position:center,center 55%;}
 .post-header .post-title {color:#fff!important;font-size:clamp(2rem,4vw,3rem);font-weight:600;letter-spacing:.01em;margin:0;text-shadow:0 2px 12px rgba(0,0,0,.38);}
 .post-header .desc{display:none;} @media(max-width:575px){.post-header{min-height:190px;padding:1.75rem 0;}}
 .conference-year{color:var(--global-text-color);font-size:1.15rem;font-weight:600;border-top:1px solid var(--global-divider-color);padding-top:.6rem;margin-top:1.4rem}
