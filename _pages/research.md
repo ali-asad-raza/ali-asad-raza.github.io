@@ -10,7 +10,7 @@ nav_order: 1
 html { overflow-x: clip; }
 .post-header { position: relative; isolation: isolate; top: -3rem; min-height: 255px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2.5rem 0; margin-bottom: -1rem; color: #fff; }
 /* Banner: Metal structure from below by Levi Saunders, CC0 1.0; https://commons.wikimedia.org/wiki/File:Metal_structure_from_below_(Unsplash).jpg */
-.post-header::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background-color: #22394b; background-image: linear-gradient(90deg,rgba(12,32,47,.71),rgba(12,32,47,.46),rgba(12,32,47,.71)),url("https://upload.wikimedia.org/wikipedia/commons/5/5d/Metal_structure_from_below_%28Unsplash%29.jpg"); background-size: cover; background-position: center, center 50%; }
+.post-header::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background-color: #18364b; background-image: linear-gradient(90deg, rgba(8,20,32,.68) 0%, rgba(8,20,32,.48) 100%), url("/assets/img/Metal_structure_from_below.jpg"); background-size: cover; background-position: center; }
 .post-header .post-title { color: #fff !important; font-size: clamp(2rem,4vw,3rem); font-weight: 600; letter-spacing: .01em; margin: 0; text-shadow: 0 2px 12px rgba(0,0,0,.38); }
 .post-header .desc { display: none; }
 .research-intro { font-size: 1.05rem; line-height: 1.8; margin: 0 0 2rem; }
