@@ -31,7 +31,7 @@ html { overflow-x: clip; }
   width: 100vw;
   transform: translateX(-50%);
   background-color: #22394b;
-  background-image: linear-gradient(90deg, rgba(16,34,51,.68), rgba(16,34,51,.45), rgba(16,34,51,.68)), url("https://images.unsplash.com/photo-1508169351866-777fc0047ac5?auto=format&fit=crop&w=1920&q=85");
+  background-image: linear-gradient(90deg, rgba(16,34,51,.68), rgba(16,34,51,.45), rgba(16,34,51,.68)), url("/assets/img/open-book.avif");
   background-size: cover;
   background-position: center, center 55%;
 }
