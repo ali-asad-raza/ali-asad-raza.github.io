@@ -9,7 +9,7 @@ nav_order: 5
 <style>
   html { overflow-x: clip; }
   .post-header { position: relative; isolation: isolate; top: -3rem; min-height: 255px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2.5rem 0; margin-bottom: -1rem; }
-  .post-header::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background-color: #22394b; /* Photo: Patrik Michalicka, Unsplash License */ background-image: linear-gradient(90deg, rgba(15,28,42,.68), rgba(15,28,42,.50)), url("https://images.unsplash.com/photo-1548094990-c16ca90f1f0d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"); background-size: cover; background-position: center, center 50%; }
+  .post-header::before { content: ""; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background-color: #22394b; /* Photo: Patrik Michalicka, Unsplash License */ background-image: linear-gradient(90deg, rgba(15,28,42,.68), rgba(15,28,42,.50)), url("/assets/img/cv-banner.avif"); background-size: cover; background-position: center, center 50%; }
   .post-header .post-title { color: #fff !important; font-size: clamp(2rem,4vw,3rem); font-weight: 600; letter-spacing: .01em; margin: 0; text-shadow: 0 2px 12px rgba(0,0,0,.38); }
   .post-header .desc { display: none; }
   @media (max-width: 575px) { .post-header { min-height: 210px; padding: 1.75rem 0; } }
