@@ -26,6 +26,84 @@
     width: 100%;
     padding-inline: 8px;
   }
+
+  /* Site-specific academic palette and typography. */
+  html:not([data-theme="dark"]) {
+    --global-theme-color: #176087;
+    --global-hover-color: #176087;
+    --global-hover-text-color: #ffffff;
+    --global-text-color: #243348;
+    --global-text-color-light: #536376;
+    --global-divider-color: #dce5ed;
+    --academic-heading-color: #173451;
+  }
+  html[data-theme="dark"] {
+    --global-theme-color: #79c5eb;
+    --global-hover-color: #79c5eb;
+    --global-hover-text-color: #1c1c1d;
+    --global-text-color: #e0e7ee;
+    --global-text-color-light: #a9b8c8;
+    --global-divider-color: #394653;
+    --academic-heading-color: #f3f7fb;
+  }
+  body {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--global-text-color);
+  }
+  #navbar .nav-link { font-weight: 400; }
+  #navbar .nav-item.active > .nav-link,
+  #navbar .nav-link.active {
+    color: var(--global-theme-color);
+    font-weight: 500;
+  }
+  body .post article {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--global-text-color);
+  }
+  body .post article p,
+  body .post article li {
+    font-weight: 400;
+    line-height: 1.7;
+  }
+  body .post article .profile .more-info p { line-height: 1.5; }
+  body .post article h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--academic-heading-color);
+  }
+  body .post article h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--academic-heading-color);
+  }
+  body .post article figure:not(.research-visual-card) figcaption {
+    font-size: .875rem;
+    line-height: 1.5;
+  }
+  body .post article a:not(.btn),
+  body footer a:not(.btn) { color: var(--global-theme-color); }
+  body .post article a:not(.btn):hover { text-decoration: underline; }
+  
+    /* Keep the secondary-page banners compact and the content within reach. */
+    body .post-header {
+      min-height: 220px;
+      padding-block: 2.1rem;
+    }
+    body .post-header .post-title {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+    }
+    @media (max-width: 575px) {
+      body .post-header {
+        min-height: 170px;
+        padding-block: 1.5rem;
+      }
+    }
+  
 </style> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Ali Asad</span> Raza </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">Home </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research Highlights </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item active"> <a class="nav-link" href="/gallery/">Gallery <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/contact/">Contact </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Gallery</h1> <p class="post-description"></p> </header> <article> <style>
   html { overflow-x: clip; }
   .post-header { position: relative; isolation: isolate; top: -3rem; min-height: 255px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2.5rem 0; margin-bottom: -1rem; }
