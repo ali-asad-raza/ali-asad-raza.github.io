@@ -13,6 +13,14 @@ nav_order: 4
 
 
 
+
+
+
+
+
+
+
+
 <style>
   html { overflow-x: clip; }
   .post-header { position: relative; isolation: isolate; top: -3rem; min-height: 255px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2.5rem 0; margin-bottom: -1rem; }
@@ -26,11 +34,18 @@ nav_order: 4
   .gallery-event h2 { font-size: 1.4rem; font-weight: 600; margin: 0 0 .35rem; }
   .gallery-event-date { color: var(--global-text-color-light, #777); margin: 0 0 1rem; }
   .gallery-photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; align-items: start; }
-  .gallery-photos a { display: block; min-width: 0; }
-  .gallery-photos img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  .gallery-photos img { display: block; width: 100%; min-width: 0; height: auto; border-radius: 4px; cursor: default; }
   @media (max-width: 767px) { .gallery-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 359px) { .gallery-photos { grid-template-columns: 1fr; } }
 </style>
+
+
+
+
+
+
+
+
 
 
 
@@ -48,25 +63,38 @@ nav_order: 4
 
 
 
+
+
+
+
+
+
+
+
 <section class="gallery-event" aria-labelledby="ksmpe-2026">
   <h2 id="ksmpe-2026">KSMPE 2026</h2>
   <p class="gallery-event-date">April 29 – May 1, 2026</p>
   <div class="gallery-photos">
-    <a href="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/1.jpg" target="_blank" rel="noopener"><img src="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/1.jpg" alt="KSMPE 2026 photograph 1" loading="lazy" decoding="async"></a>
-    <a href="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/2.jpg" target="_blank" rel="noopener"><img src="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/2.jpg" alt="KSMPE 2026 photograph 2" loading="lazy" decoding="async"></a>
+    <img src="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/1.jpg" alt="KSMPE 2026 photograph 1" loading="lazy" decoding="async">
+    <img src="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/2.jpg" alt="KSMPE 2026 photograph 2" loading="lazy" decoding="async">
   </div>
 </section>
+
 
 <section class="gallery-event" aria-labelledby="aspen-2025">
   <h2 id="aspen-2025">ASPEN 2025 — Taiwan</h2>
   <p class="gallery-event-date">November 25–28, 2025</p>
   <div class="gallery-photos">
-    <a href="/assets/img/ASPEN%202025/1.jpg" target="_blank" rel="noopener"><img src="/assets/img/ASPEN%202025/1.jpg" alt="ASPEN 2025 photograph 1" loading="lazy" decoding="async"></a>
-    <a href="/assets/img/ASPEN%202025/2.jpg" target="_blank" rel="noopener"><img src="/assets/img/ASPEN%202025/2.jpg" alt="ASPEN 2025 photograph 2" loading="lazy" decoding="async"></a>
-    <a href="/assets/img/ASPEN%202025/3.jpg" target="_blank" rel="noopener"><img src="/assets/img/ASPEN%202025/3.jpg" alt="ASPEN 2025 photograph 3" loading="lazy" decoding="async"></a>
-    <a href="/assets/img/ASPEN%202025/4.jpg" target="_blank" rel="noopener"><img src="/assets/img/ASPEN%202025/4.jpg" alt="ASPEN 2025 photograph 4" loading="lazy" decoding="async"></a>
+    <img src="/assets/img/ASPEN%202025/1.jpg" alt="ASPEN 2025 photograph 1" loading="lazy" decoding="async">
+    <img src="/assets/img/ASPEN%202025/2.jpg" alt="ASPEN 2025 photograph 2" loading="lazy" decoding="async">
+    <img src="/assets/img/ASPEN%202025/3.jpg" alt="ASPEN 2025 photograph 3" loading="lazy" decoding="async">
+    <img src="/assets/img/ASPEN%202025/4.jpg" alt="ASPEN 2025 photograph 4" loading="lazy" decoding="async">
   </div>
 </section>
+
+
+
+
 
 
 
