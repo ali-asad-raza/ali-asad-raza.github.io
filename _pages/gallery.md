@@ -9,6 +9,10 @@ nav_order: 4
 
 
 
+
+
+
+
 <style>
   html { overflow-x: clip; }
   .post-header { position: relative; isolation: isolate; top: -3rem; min-height: 255px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2.5rem 0; margin-bottom: -1rem; }
@@ -31,10 +35,27 @@ nav_order: 4
 
 
 
+
+
+
+
 <p class="gallery-intro">Photographs from conferences, research activities, academic events, and milestones.</p>
 
 
 
+
+
+
+
+
+<section class="gallery-event" aria-labelledby="ksmpe-2026">
+  <h2 id="ksmpe-2026">KSMPE 2026</h2>
+  <p class="gallery-event-date">April 29 – May 1, 2026</p>
+  <div class="gallery-photos">
+    <a href="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/1.jpg" target="_blank" rel="noopener"><img src="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/1.jpg" alt="KSMPE 2026 photograph 1" loading="lazy" decoding="async"></a>
+    <a href="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/2.jpg" target="_blank" rel="noopener"><img src="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/2.jpg" alt="KSMPE 2026 photograph 2" loading="lazy" decoding="async"></a>
+  </div>
+</section>
 
 <section class="gallery-event" aria-labelledby="aspen-2025">
   <h2 id="aspen-2025">ASPEN 2025 — Taiwan</h2>
@@ -46,6 +67,8 @@ nav_order: 4
     <a href="/assets/img/ASPEN%202025/4.jpg" target="_blank" rel="noopener"><img src="/assets/img/ASPEN%202025/4.jpg" alt="ASPEN 2025 photograph 4" loading="lazy" decoding="async"></a>
   </div>
 </section>
+
+
 
 
 <!-- Add future event sections here, newest first. -->
