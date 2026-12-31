@@ -20,6 +20,84 @@
     width: 100%;
     padding-inline: 8px;
   }
+
+  /* Site-specific academic palette and typography. */
+  html:not([data-theme="dark"]) {
+    --global-theme-color: #176087;
+    --global-hover-color: #176087;
+    --global-hover-text-color: #ffffff;
+    --global-text-color: #243348;
+    --global-text-color-light: #536376;
+    --global-divider-color: #dce5ed;
+    --academic-heading-color: #173451;
+  }
+  html[data-theme="dark"] {
+    --global-theme-color: #79c5eb;
+    --global-hover-color: #79c5eb;
+    --global-hover-text-color: #1c1c1d;
+    --global-text-color: #e0e7ee;
+    --global-text-color-light: #a9b8c8;
+    --global-divider-color: #394653;
+    --academic-heading-color: #f3f7fb;
+  }
+  body {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--global-text-color);
+  }
+  #navbar .nav-link { font-weight: 400; }
+  #navbar .nav-item.active > .nav-link,
+  #navbar .nav-link.active {
+    color: var(--global-theme-color);
+    font-weight: 500;
+  }
+  body .post article {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--global-text-color);
+  }
+  body .post article p,
+  body .post article li {
+    font-weight: 400;
+    line-height: 1.7;
+  }
+  body .post article .profile .more-info p { line-height: 1.5; }
+  body .post article h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--academic-heading-color);
+  }
+  body .post article h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--academic-heading-color);
+  }
+  body .post article figure:not(.research-visual-card) figcaption {
+    font-size: .875rem;
+    line-height: 1.5;
+  }
+  body .post article a:not(.btn),
+  body footer a:not(.btn) { color: var(--global-theme-color); }
+  body .post article a:not(.btn):hover { text-decoration: underline; }
+  {% if page.permalink != '/' %}
+    /* Keep the secondary-page banners compact and the content within reach. */
+    body .post-header {
+      min-height: 220px;
+      padding-block: 2.1rem;
+    }
+    body .post-header .post-title {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+    }
+    @media (max-width: 575px) {
+      body .post-header {
+        min-height: 170px;
+        padding-block: 1.5rem;
+      }
+    }
+  {% endif %}
 </style>
 <header>
   <!-- Nav Bar -->
