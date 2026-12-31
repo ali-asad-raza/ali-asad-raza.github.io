@@ -28,7 +28,7 @@ nav_order: 6
 </style>
 
 <div class="academic-contact">
-  <p class="contact-intro">For research collaboration, academic discussions, or questions about my work, feel free to contact me by email.</p>
+  <p class="contact-intro">I welcome opportunities for research collaboration, scientific discussions, and the exchange of ideas. Please feel free to contact me regarding my research or academic inquiries.</p>
   <section>
     <h2>Contact Information</h2>
     <p class="contact-email"><i class="fas fa-envelope" aria-hidden="true"></i> &nbsp;<a href="mailto:20247292@gs.cwnu.ac.kr">20247292@gs.cwnu.ac.kr</a></p>
