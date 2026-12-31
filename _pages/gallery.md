@@ -72,7 +72,7 @@ nav_order: 4
 
 
 <section class="gallery-event" aria-labelledby="ksmpe-2026">
-  <h2 id="ksmpe-2026">KSMPE 2026</h2>
+  <h2 id="ksmpe-2026">KSMPE 2026 — Changwon, South Korea</h2>
   <p class="gallery-event-date">April 29 – May 1, 2026</p>
   <div class="gallery-photos">
     <img src="/assets/img/KSMPE%202026-04-29%20to%202026-05-01/1.jpg" alt="KSMPE 2026 photograph 1" loading="lazy" decoding="async">
@@ -82,7 +82,7 @@ nav_order: 4
 
 
 <section class="gallery-event" aria-labelledby="aspen-2025">
-  <h2 id="aspen-2025">ASPEN 2025 — Taiwan</h2>
+  <h2 id="aspen-2025">ASPEN 2025 — Taipei, Taiwan</h2>
   <p class="gallery-event-date">November 25–28, 2025</p>
   <div class="gallery-photos">
     <img src="/assets/img/ASPEN%202025/1.jpg" alt="ASPEN 2025 photograph 1" loading="lazy" decoding="async">
