@@ -10,7 +10,8 @@ profile:
   image_circular: false
   more_info: >
     <p>NDE &amp; SHM Laboratory</p>
-    <p>Changwon National University, South Korea</p>
+    <p>Changwon National University</p>
+    <p>South Korea</p>
 
 selected_papers: false
 social: false
@@ -93,7 +94,7 @@ latest_posts:
   }
   .profile img { border: 1px solid var(--portfolio-border); border-radius: 8px; box-shadow: 0 8px 22px rgba(27, 60, 86, .09); }
   .profile .more-info { font-family: inherit; font-size: .87rem; line-height: 1.5; color: var(--portfolio-muted); }
-  .profile .more-info p { margin: .2rem 0; }
+  .profile .more-info p { margin: .2rem 0; text-align: left; }
   .academic-home-section { clear: both; padding-top: 1.6rem; margin-top: 1.8rem; border-top: 1px solid var(--portfolio-border); }
   .academic-home-section h2 { margin-bottom: 1rem; }
   .home-quick-links { display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; margin:1rem 0 0; }
