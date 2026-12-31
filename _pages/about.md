@@ -92,6 +92,8 @@ latest_posts:
   .profile .more-info p { margin: .2rem 0; }
   .academic-home-section { clear: both; padding-top: 1.6rem; margin-top: 1.8rem; border-top: 1px solid var(--portfolio-border); }
   .academic-home-section h2 { margin-bottom: 1rem; }
+  .home-quick-links { display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; margin:1rem 0 0; }
+  .home-quick-links a { font-weight:500; }
   .research-visual-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; align-items:start; }
   .research-visual-card { min-width:0; margin:0; }
   .research-visual-card svg, .research-visual-card img { display:block; width:100%; height:auto; border:1px solid var(--portfolio-border); border-radius:9px; overflow:hidden; background:#f5f8fa; }
@@ -112,13 +114,13 @@ latest_posts:
   html[data-theme="dark"] .experience-present { color: #86d9a3; }
 </style>
 
-## About Me
+## Hi, I'm Asad, a Graduate Researcher
 
-Welcome to my profile! I am a graduate researcher in Smart Manufacturing Engineering at Changwon National University, South Korea, affiliated with the Non-Destructive Evaluation and Structural Health Monitoring (NDE & SHM) Laboratory. I received my Bachelor's degree in Mechanical Engineering from Superior College Lahore, Pakistan, and am currently completing my M.Sc. in Mechatronics (Smart Manufacturing).
+I am currently completing my master's degree in Mechatronics (Smart Manufacturing) at Changwon National University, South Korea, where I conduct research in the Non-Destructive Evaluation and Structural Health Monitoring (NDE & SHM) Laboratory.
 
-My academic and research interests focus on developing advanced methodologies for defect detection, localization, and characterization in engineering structures. My research integrates wave propagation mechanics, ultrasonic sensing, signal processing, numerical simulations, and physics-informed machine learning to develop accurate and reliable techniques for non-destructive evaluation and structural health monitoring.
+My research is driven by an interest in how ultrasonic guided waves interact with defects and how those signals can help us locate and characterize damage in structures. I combine wave propagation physics, signal processing, finite element simulations, and experimental validation. I am also exploring physics-informed machine learning and inverse methods for more accurate defect imaging.
 
-<a href="/contact/">Contact <i class="fas fa-external-link-alt" aria-hidden="true" style="font-size: .78em; margin-left: .15em;"></i></a>
+<p class="home-quick-links"><a href="/research/">Research</a><a href="/publications/">Publications</a><a href="/cv/">CV</a><a href="/contact/">Contact</a></p>
 
 <section class="academic-home-section">
   <h2>Research Interests</h2>
@@ -148,7 +150,7 @@ My academic and research interests focus on developing advanced methodologies fo
 <section class="academic-home-section">
   <h2>Research Experience</h2>
   <div class="academic-detail">
-    <strong>Graduate Research Assistant</strong>
+    <strong>Graduate Researcher</strong>
     <p>NDE &amp; SHM Laboratory, Changwon National University · Sep 2024 – <span class="experience-present">Present</span></p>
     <p>Ultrasonic guided-wave imaging, experimental investigations, finite element simulations, and physics-informed inverse methods for structural defect localization.</p>
   </div>
