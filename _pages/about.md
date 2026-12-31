@@ -87,6 +87,10 @@ latest_posts:
   .post article { line-height: 1.75; color: var(--portfolio-text); }
   .post article h2 { color: var(--portfolio-heading); font-size: 1.5rem; font-weight: 600; letter-spacing: -.015em; }
   .profile { max-width: 230px; }
+  .post article .profile.float-right { float: right !important; margin: 0 0 1rem 1.25rem; }
+  @media (max-width: 575px) {
+    .post article .profile.float-right { float: none !important; width: 100%; max-width: 230px; margin: 0 auto 1.25rem; }
+  }
   .profile img { border: 1px solid var(--portfolio-border); border-radius: 8px; box-shadow: 0 8px 22px rgba(27, 60, 86, .09); }
   .profile .more-info { font-family: inherit; font-size: .87rem; line-height: 1.5; color: var(--portfolio-muted); }
   .profile .more-info p { margin: .2rem 0; }
