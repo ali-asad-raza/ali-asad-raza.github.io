@@ -5,7 +5,7 @@ permalink: /
 subtitle: Graduate Researcher · Smart Manufacturing Engineering · Changwon National University, South Korea
 
 profile:
-  align: left
+  align: right
   image: ali_asad_raza.jpg
   image_circular: false
   more_info: >
