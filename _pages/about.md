@@ -8,10 +8,6 @@ profile:
   align: right
   image: ali_asad_raza.jpg
   image_circular: false
-  more_info: >
-    <p>NDE &amp; SHM Laboratory</p>
-    <p>Changwon National University</p>
-    <p>South Korea</p>
 
 selected_papers: false
 social: false
