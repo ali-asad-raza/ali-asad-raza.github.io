@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 nav: true
 nav_order: 2
 ---
@@ -74,12 +74,23 @@ html { overflow-x: clip; }
 .publication-list .doi-link {
   overflow-wrap: anywhere;
 }
+.publication-jump { display:flex; flex-wrap:wrap; gap:.65rem 1.2rem; margin:0 0 1.8rem; padding-bottom:1rem; border-bottom:1px solid var(--global-divider-color); }
+.publication-jump a { font-weight:500; }
+.publication-section { scroll-margin-top:5rem; }
+.publication-section + .publication-section { margin-top:2.6rem; padding-top:1.5rem; border-top:1px solid var(--global-divider-color); }
+.publication-section h2 { font-size:1.5rem; font-weight:600; margin-bottom:.8rem; }
+.publication-list { overflow-wrap:anywhere; }
 </style>
 
-## Journal Articles
+<nav class="publication-jump" aria-label="Publication sections">
+  <a href="#journal-articles">Journal Articles</a>
+  <a href="#conference-presentations">Conference Presentations</a>
+  <a href="https://scholar.google.com/citations?user=CypdlrUAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+</nav>
 
+<section class="publication-section" id="journal-articles">
+<h2>Journal Articles</h2>
 <h3 class="publication-year">2026</h3>
-
 <!-- Keep the newest article first; assign each new article the next unused number. -->
 <ol class="publication-list" reversed start="1">
   <li value="1">
@@ -90,3 +101,20 @@ html { overflow-x: clip; }
     <a class="doi-link" href="https://doi.org/10.1155/stc/3762985" target="_blank" rel="noopener noreferrer">https://doi.org/10.1155/stc/3762985</a>
   </li>
 </ol>
+</section>
+
+<section class="publication-section" id="conference-presentations">
+<h2>Conference Presentations</h2>
+<h3 class="publication-year">2026</h3>
+<!-- Keep the newest presentation first; assign each new entry the next unused number. -->
+<ol class="publication-list" reversed start="4">
+<li value="4"><strong>Phase-Based Guided Wave Imaging for Defect Localization in Plate Structures</strong><br>KSMPE, South Korea &middot; April 2026 &middot; Oral presentation &nbsp; <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12859588" target="_blank" rel="noopener noreferrer">Proceedings (DBpia) <i class="fas fa-external-link-alt" aria-hidden="true"></i></a></li>
+</ol>
+
+<h3 class="publication-year">2025</h3>
+<ol class="publication-list" reversed start="3">
+<li value="3"><strong>Lamb Wave Phase Response Analysis for Defect Localization in Plate Structures</strong><br>ASPEN, Taiwan &middot; November 2025 &middot; Oral presentation &nbsp; <a href="https://aspen2025.org/" target="_blank" rel="noopener noreferrer">Conference website <i class="fas fa-external-link-alt" aria-hidden="true"></i></a></li>
+<li value="2"><strong>A Phase-Driven Ultrasonic Wave Imaging Framework for Defect Localization in Plate-Like Structures</strong><br>KSNT, South Korea &middot; November 2025 &middot; Oral presentation</li>
+<li value="1"><strong>Lamb Wave Phase Response Analysis for Defect Localization in Plates and Future Directions in Ultrasonic Visualization Using Machine Learning</strong><br>KSNT, South Korea &middot; May 2025 &middot; Poster presentation &nbsp; <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12265503" target="_blank" rel="noopener noreferrer">Proceedings (DBpia) <i class="fas fa-external-link-alt" aria-hidden="true"></i></a></li>
+</ol>
+</section>
