@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /research/
-title: Research
+title: Research Highlights
 nav: true
 nav_order: 1
 ---
