@@ -98,6 +98,28 @@
       }
     }
   {% endif %}
+
+  /* Collapse the navigation on small tablets before long labels meet the site name. */
+  @media (min-width: 576px) and (max-width: 839.98px) {
+    #navbar.navbar-expand-sm .navbar-toggler { display: block !important; margin-left: auto; }
+    #navbar.navbar-expand-sm .navbar-collapse { flex-basis: 100%; width: 100%; text-align: left; }
+    #navbar.navbar-expand-sm .navbar-collapse:not(.show) { display: none !important; }
+    #navbar.navbar-expand-sm .navbar-collapse.show { display: block !important; }
+    #navbar.navbar-expand-sm .navbar-menu-list {
+      flex-direction: column;
+      align-items: flex-start;
+      margin-left: 0;
+      width: 100%;
+    }
+    #navbar .navbar-menu-list > .nav-item { width: 100%; }
+    #navbar .navbar-menu-list .dropdown-menu {
+      position: static;
+      width: 100%;
+      min-width: 100%;
+      text-align: left;
+      box-shadow: none;
+    }
+  }
 </style>
 <header>
   <!-- Nav Bar -->
