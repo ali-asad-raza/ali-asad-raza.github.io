@@ -7,6 +7,8 @@ nav_order: 4
 ---
 
 
+
+
 <style>
   html { overflow-x: clip; }
   .post-header { position: relative; isolation: isolate; top: -3rem; min-height: 255px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2.5rem 0; margin-bottom: -1rem; }
@@ -19,14 +21,19 @@ nav_order: 4
   .gallery-event { padding: 0 0 1.75rem; margin: 0 0 1.75rem; border-bottom: 1px solid var(--global-divider-color, #ddd); }
   .gallery-event h2 { font-size: 1.4rem; font-weight: 600; margin: 0 0 .35rem; }
   .gallery-event-date { color: var(--global-text-color-light, #777); margin: 0 0 1rem; }
-  .gallery-photos { columns: 2; column-gap: 1rem; }
-  .gallery-photos a { display: block; break-inside: avoid; margin: 0 0 1rem; }
+  .gallery-photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; align-items: start; }
+  .gallery-photos a { display: block; min-width: 0; }
   .gallery-photos img { display: block; width: 100%; height: auto; border-radius: 4px; }
-  @media (max-width: 575px) { .gallery-photos { columns: 1; } }
+  @media (max-width: 767px) { .gallery-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 359px) { .gallery-photos { grid-template-columns: 1fr; } }
 </style>
 
 
+
+
 <p class="gallery-intro">Photographs from conferences, research activities, academic events, and milestones.</p>
+
+
 
 
 <section class="gallery-event" aria-labelledby="aspen-2025">
@@ -39,5 +46,6 @@ nav_order: 4
     <a href="/assets/img/ASPEN%202025/4.jpg" target="_blank" rel="noopener"><img src="/assets/img/ASPEN%202025/4.jpg" alt="ASPEN 2025 photograph 4" loading="lazy" decoding="async"></a>
   </div>
 </section>
+
 
 <!-- Add future event sections here, newest first. -->
