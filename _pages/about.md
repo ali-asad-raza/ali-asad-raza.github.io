@@ -124,7 +124,7 @@ I am currently completing my master's degree in Mechatronics (Smart Manufacturin
 
 My research is driven by an interest in how ultrasonic guided waves interact with defects and how those signals can help us locate and characterize damage in structures. I combine wave propagation physics, signal processing, finite element simulations, and experimental validation. I am also exploring physics-informed machine learning and inverse methods for more accurate defect imaging.
 
-<p class="home-quick-links"><a href="/research/">Research</a><a href="/publications/">Publications</a><a href="/cv/">CV</a><a href="/contact/">Contact</a></p>
+<p class="home-quick-links"><a href="/research/">Research Highlights</a><a href="/publications/">Publications</a><a href="/cv/">CV</a><a href="/contact/">Contact</a></p>
 
 <section class="academic-home-section">
   <h2>Research Interests</h2>
